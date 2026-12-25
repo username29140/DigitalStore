@@ -1,6 +1,6 @@
 # DigitalStore
 
-Student ID SECOND_ID  
+Student ID 73703  
 Partner ID 73703
 
 [Live application](APP_URL) · [Partner application](PARTNER_URL) · [Partner repository](PARTNER_REPO)
